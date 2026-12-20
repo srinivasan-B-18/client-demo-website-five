@@ -198,7 +198,7 @@ const Footer = () => {
         <div className="flex flex-col justify-between gap-5 py-7 sm:flex-row sm:items-center">
 
           <p className="text-[10px] font-medium uppercase tracking-[1.5px] text-white/30">
-            © {new Date().getFullYear()} PRO FUEL. ALL RIGHTS RESERVED.
+            PRO FUEL. ALL RIGHTS RESERVED.
           </p>
 
           <p className="text-[10px] font-bold uppercase tracking-[2px] text-white/40">
