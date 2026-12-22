@@ -2,6 +2,7 @@ import { Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { AppContextProvider } from "@/context/AppContext";
 
 const poppins = Poppins({
   subsets:['latin'],
@@ -20,9 +21,11 @@ export default function RootLayout({ children }) {
       className={`${poppins.className} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar/>
-        {children}
-        <Footer/>
+        <AppContextProvider>
+          <Navbar/>
+            {children}
+          <Footer/>
+        </AppContextProvider>
       </body>
     </html>
   );
